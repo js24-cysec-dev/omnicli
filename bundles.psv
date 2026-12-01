@@ -1,0 +1,29 @@
+name|summary|tools
+starter|First-pass recon, web, capture, cracking, reversing and a vault|nmap subfinder httpx nuclei ffuf gobuster sqlmap wireshark hashcat john ghidra volatility3 keepassxc
+recon|Subdomains, DNS, probing, crawling, URL history and OSINT identities|subfinder httpx dnsx naabu katana gau waybackurls assetfinder amass nuclei theharvester sherlock holehe bbot
+web|Proxies, content discovery, parameter and CMS testing|zaproxy burpsuite mitmproxy ffuf feroxbuster dirsearch arjun dalfox sqlmap wpscan nuclei
+network|Capture, MITM, tunnels, IDS, pivoting and bandwidth checks|wireshark tshark tcpdump ngrep socat chisel bettercap responder suricata zeek proxychains tailscale cloudflared ngrok nethogs iftop
+wireless|Wi-Fi and Bluetooth auditing with external adapters|aircrack-ng airgeddon wifite kismet reaver hcxdumptool hcxtools wifiphisher fluxion wavemon ubertooth
+exploitation|Frameworks, shell handling, adversary emulation and exploit development|metasploit exploitdb sliver caldera pwntools pwncat-cs ropper ropgadget one-gadget
+credentials|Cracking, spraying and wordlists|hashcat john hydra medusa patator crunch seclists ophcrack mimikatz pypykatz lsassy
+ad|Active Directory collection and abuse from an authorized host|bloodhound sharphound impacket netexec mitm6 certipy-ad kerbrute rubeus smbmap evil-winrm pypykatz lsassy coercer
+reversing|Static and dynamic analysis for binaries, APKs and malware|ghidra radare2 rizin gdb pwndbg peda jadx apktool frida-tools objection capa floss binwalk sysinternals
+forensics|Memory, disk, carving, metadata, timelines, logs and Windows event hunting|autopsy sleuthkit volatility3 plaso bulk-extractor foremost testdisk exiftool yara oletools chainsaw hayabusa velociraptor
+defense|Auditing, anti-malware, integrity, IDS and network defense|lynis rkhunter chkrootkit clamav ufw fail2ban aide osquery yara suricata wazuh-agent crowdsec sysmon
+privacy|Vaults, encryption, VPN and anonymous browsing|tor torbrowser-launcher mullvad-vpn protonvpn tailscale wireguard-tools openvpn keepassxc veracrypt gnupg age nextcloud-desktop
+cloud|Containers, supply chain, Kubernetes and cloud posture|trivy grype syft cosign osv-scanner gitleaks trufflehog checkov prowler kubescape kubeaudit kubesec terrascan kubectl helm k9s
+mobile|Android and iOS app analysis and device control|adb fastboot scrcpy mobsf androguard apkid apkleaks frida-tools objection ideviceinstaller
+hardware|SDR, RFID, NFC, JTAG, firmware and embedded development|hackrf rtl-sdr gqrx-sdr gnuradio urh proxmark3 mfoc libnfc-bin openocd flashrom pulseview arduino kicad platformio minicom picocom bladerf
+phishing|Authorized awareness and social-engineering simulations|set gophish evilginx2 king-phisher wifiphisher zphisher
+dev|Editors, IDEs, compilers, runtimes and API tooling|vscode cursor sublime-text neovim intellij-idea pycharm git gh lazygit make cmake gcc clang go nodejs python java dotnet-sdk maven gradle php ruby kotlin jq yq httpie insomnia shellcheck terraform ansible
+desktop|Everyday desktop essentials|firefox google-chrome libreoffice thunderbird vlc gimp keepassxc remmina timeshift 7zip flameshot copyq localsend
+media|Video, photo, audio and home theatre|vlc obs-studio handbrake shotcut kdenlive darktable digikam gimp krita inkscape blender audacity lmms musescore kodi ffmpeg
+office|Documents, notes, research and study|libreoffice onlyoffice wps-office microsoft-office obsidian joplin logseq notion evernote zotero calibre anki okular
+terminal|Shells, terminals, prompts and command-line upgrades|tmux zsh fish starship fzf bat eza ripgrep fd btop fastfetch zoxide alacritty kitty wezterm nushell oh-my-posh
+database|Database engines and SQL clients|postgresql mysql mariadb sqlite redis mongodb dbeaver pgadmin sqlitebrowser beekeeper-studio mysql-workbench
+virtualization|Virtual machines, images and local labs|virtualbox qemu vagrant packer multipass virt-manager gnome-boxes vmware-workstation
+gaming|Steam, Wine, Proton and performance overlays|steam lutris heroic bottles wine gamemode mangohud winetricks prismlauncher protontricks protonup-qt
+communication|Chat, mail, meetings and calls|discord slack zoom teams telegram signal element whatsapp thunderbird evolution mailspring
+container|Container engines, desktop UIs, registries and Kubernetes tooling|docker podman docker-desktop podman-desktop rancher-desktop nerdctl buildah skopeo dive lazydocker kubectl helm k9s kind
+windows-toolkit|Windows triage, debugging, productivity and remote access|sysinternals windbg x64dbg dnspy adb fastboot wireshark nmap python git vscode 7zip microsoft-powertoys notepad-plus-plus sharex windirstat
+kali-everything|The full Kali metapackage (very large)|kali-linux-everything

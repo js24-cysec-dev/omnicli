@@ -1,0 +1,45 @@
+#compdef omnicli
+_omnicli() {
+  local -a commands tools bundles
+  commands=(
+    'search:search the catalog'
+    'list:list catalog tools'
+    'categories:list categories'
+    'info:show one tool'
+    'install:install tools'
+    'remove:remove tools'
+    'update:refresh package metadata'
+    'upgrade:upgrade installed catalog tools'
+    'installed:list installed catalog tools'
+    'bundles:list bundles'
+    'bundle:install a bundle'
+    'doctor:check the environment'
+    'stats:catalog statistics'
+    'export:export the catalog'
+    'verify:validate the catalog'
+    'completion:print shell completion'
+  )
+  if (( CURRENT == 2 )); then
+    _describe 'command' commands
+    return
+  fi
+  case $words[2] in
+    install|info|remove)
+      tools=(${(f)"$(omnicli list --ids 2>/dev/null)"})
+      _describe 'tool' tools;;
+    bundle)
+      bundles=(${(f)"$(omnicli bundles --ids 2>/dev/null)"})
+      _describe 'bundle' bundles;;
+    completion)
+      _values 'shell' bash zsh fish;;
+    *)
+      _arguments \
+        '--platform[target platform]:platform:(ubuntu kali windows)' \
+        '--source[force a backend]:source:(apt snap pipx go npm cargo gem winget choco scoop manual)' \
+        '--color[color mode]:mode:(auto always never)' \
+        '--json[machine-readable output]' \
+        '*:argument:';;
+  esac
+}
+_omnicli "$@"
+
